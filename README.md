@@ -59,7 +59,7 @@ GROUP BY vehicle_type;
 
 
 Tech stack suggestions
-- Frontend visualization: Power BI, Tableau, Looker Studio, or React + D3/Chart.js
+- Frontend visualization: Power BI
 - Backend / ETL: Airflow, Azure Data Factory, or scheduled Python (pandas) jobs
 - Storage: PostgreSQL or MS SQL for relational; S3 for raw CSV/Parquet storage
 - Auth and deployment: Docker, NGINX, hosted on Azure, AWS, or GCP
